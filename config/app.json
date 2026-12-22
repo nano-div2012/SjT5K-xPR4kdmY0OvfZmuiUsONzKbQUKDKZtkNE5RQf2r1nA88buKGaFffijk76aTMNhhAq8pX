@@ -1,6 +1,12 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
+  "appName": "Claricam",
+  "packageName": "com.claricam.app",
   "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "permissions": [
+    "camera",
+    "video",
+    "audio",
+    "file_manager",
+    "vibrate"
+  ]
 }
